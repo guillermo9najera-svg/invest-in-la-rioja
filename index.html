@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
 <title>Finca Los Arcos · Villalba de Rioja</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -154,18 +155,18 @@ body.cajon-activo #cajon-btn{display:block;}
 
 /* ---------- vídeos ---------- */
 .vd{margin:0;background:var(--card);border-radius:2px;overflow:hidden;}
-.vd video{width:100%;height:430px;object-fit:contain;display:block;background:#241d1b;}
+.vd video{width:100%;height:auto;aspect-ratio:9/16;max-height:560px;object-fit:contain;display:block;background:#241d1b;}
 .vd figcaption{font-size:12.5px;color:var(--ink);padding:10px 13px;line-height:1.4;}
 .vd figcaption b{color:var(--wine);}
 .dur{font-size:11px;font-weight:700;color:var(--muted);background:var(--bg);padding:1px 6px;border-radius:2px;margin-left:5px;}
-@media(max-width:900px){.vd video{height:340px;}}
 
 /* ---------- galería ---------- */
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;}
-.gal.wide{grid-template-columns:repeat(auto-fill,minmax(400px,1fr));}
+.gal{column-width:260px;column-gap:14px;}
+.gal.vids{column-width:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;}
+.gal>.ph{break-inside:avoid;margin:0 0 14px;}
+.gal.wide{column-width:400px;}
 .ph{margin:0;background:var(--card);border-radius:2px;overflow:hidden;}
-.ph img{width:100%;height:260px;object-fit:cover;display:block;background:var(--card);}
-.gal.wide .ph img{height:300px;}
+.ph img{width:100%;height:auto;display:block;background:var(--card);}
 .ph figcaption{font-size:12.5px;color:var(--ink);padding:9px 12px;line-height:1.35;}
 .ph figcaption b{color:var(--wine);}
 .plan{margin:0 0 18px;border:1px solid var(--line);border-radius:2px;background:#fff;padding:14px;}
@@ -429,7 +430,7 @@ section.modelo-head .kpis-inv{margin-top:22px;}
   <div class="gal wide">
 <figure class="ph"><img src="img/salon.jpg" alt="Salón" loading="lazy"><figcaption><b>Salón</b> · 75,07 m² en dos ambientes, con grandes ventanales al jardín.</figcaption></figure>
 <figure class="ph"><img src="img/salon-chimenea.jpg" alt="Salón con chimenea" loading="lazy"><figcaption><b>Salón con chimenea</b> · Vigas vistas y muro de piedra.</figcaption></figure>
-<figure class="ph"><img src="img/sala-estar.jpg" alt="Sala de estar" loading="lazy"><figcaption><b>Sala de estar</b> · Con biblioteca, junto al salón.</figcaption></figure>
+<figure class="ph"><img src="img/dormitorio-2.jpg" alt="Dormitorio con vigas de madera" loading="lazy"><figcaption><b>Dormitorio</b> · Vigas de madera, muro de piedra y suelo de roble.</figcaption></figure>
   </div>
   <div class="gal" style="margin-top:14px;">
 <figure class="ph"><img src="img/cocina.jpg" alt="Cocina" loading="lazy"><figcaption><b>Cocina</b> · Isla central y acceso directo al comedor.</figcaption></figure>
@@ -480,7 +481,7 @@ section.modelo-head .kpis-inv{margin-top:22px;}
   <h2>Vídeos</h2>
   <p class="st">Recorridos por la casa</p>
   <p class="sd">Grabaciones de la visita, tomadas con el móvil en vertical. No se descargan hasta que pulsas play. El primero es el que más aporta: es la única imagen de la zona de ocio y la cava, que son los metros que faltan por acotar en los planos.</p>
-  <div class="gal">
+  <div class="gal vids">
     <figure class="vd">
       <video controls preload="none" playsinline poster="vid/billar-cava.jpg">
         <source src="vid/billar-cava.mp4" type="video/mp4">
